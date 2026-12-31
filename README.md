@@ -32,6 +32,9 @@ This project analyzes Amazon sales data to understand sales performance, custome
 4. Sales performance analysis
 5. Excel reporting
 6. Power BI dashboard development
+## Dashboard Preview
+
+![Amazon Sales Dashboard](amazon_dashboard.png)
 
 ## 6. Key Business Insights
 - Set category contributed the highest sales.
