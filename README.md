@@ -32,8 +32,9 @@ This project analyzes Amazon sales data to understand sales performance, custome
 4. Sales performance analysis
 5. Excel reporting
 6. Power BI dashboard development
-## Dashboard Preview
 
+
+## Dashboard Preview
 ![Amazon Sales Dashboard](amazon_dashboard.png)
 
 ## 6. Key Business Insights
@@ -52,6 +53,7 @@ This project analyzes Amazon sales data to understand sales performance, custome
 This project demonstrates practical data analytics skills, including data cleaning, exploratory analysis, reporting, and business intelligence visualization.
 
 ## 9. Author
+
 **Piyush Bhavarjar**
 
 GitHub: https://github.com/bpeyush7-eng
