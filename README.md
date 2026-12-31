@@ -1,33 +1,54 @@
-# Amazon Sales Analysis
+# Amazon Sales Analysis | Data Analytics Portfolio
 
-## Project Overview
-Analyzed Amazon sales data to identify sales trends,
-top-performing categories and customer locations.
+## 1. Project Overview
+This project analyzes Amazon sales data to understand sales performance, customer ordering patterns, product categories, and geographical sales distribution.
 
-## Tools Used
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
-- Excel
-- Power BI
+## 2. Business Objectives
+- Analyze overall sales performance.
+- Identify top-performing product categories.
+- Find cities generating the highest sales.
+- Understand order status and fulfilment patterns.
+- Generate actionable business insights.
 
-## Business Objectives
-- Analyze total sales and orders.
-- Identify top-performing categories.
-- Find high-performing cities.
-- Understand order status distribution.
+## 3. Tools & Technologies
+- **Python:** Pandas, NumPy, Matplotlib, Seaborn
+- **Excel:** Data cleaning, analysis and reporting
+- **Power BI:** Interactive dashboard and visualization
 
-## Key Performance Indicators
-- Total Orders: 120,378
-- Total Sales Amount: 83,308,653.30
-- Average Order Amount: 645.93
-- Total Categories: 9
+## 4. Key Performance Indicators
 
-## Project Workflow
-1. Data Cleaning
-2. Exploratory Data Analysis
-3. Excel Reporting
-4. Power BI Dashboard
-5. Business Insights
+| KPI | Result |
+|---|---:|
+| Total Orders | 120,378 |
+| Total Sales Amount | 83,308,653.30 |
+| Average Order Amount | 645.93 |
+| Total Categories | 9 |
+| Total Cities | 8,955 |
 
-## Conclusion
-The project helps understand sales performance
-and identify important business trends.
+## 5. Project Workflow
+1. Data collection and inspection
+2. Data cleaning and preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Sales performance analysis
+5. Excel reporting
+6. Power BI dashboard development
+
+## 6. Key Business Insights
+- Set category contributed the highest sales.
+- Kurta was another major sales contributor.
+- Bengaluru generated the highest city-level sales.
+- Hyderabad and Mumbai were also important sales markets.
+
+## 7. Project Files
+- `project.ipynb` – Python analysis
+- `Amazon_Cleaned_Data.xlsx` – Cleaned dataset
+- `Amazon_Final_Project_Report.xlsx` – Excel report
+- `amazon_sales_dashboard_v2 (2).pbix` – Power BI dashboard
+
+## 8. Conclusion
+This project demonstrates practical data analytics skills, including data cleaning, exploratory analysis, reporting, and business intelligence visualization.
+
+## 9. Author
+**Piyush Bhavarjar**
+
+GitHub: https://github.com/bpeyush7-eng
